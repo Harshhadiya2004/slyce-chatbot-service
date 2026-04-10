@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"D:/test-chatbot/MCP/models/\"*.py)",
+      "Bash(dir /B \"D:\\\\test-chatbot\\\\MCP\\\\models\\\\*.py\")",
+      "Bash(dir \"D:\\\\test-chatbot\\\\MCP\\\\data\")",
+      "Bash(dir \"D:\\\\test-chatbot\\\\MCP\\\\data\\\\category_indices\")"
+    ]
+  }
+}

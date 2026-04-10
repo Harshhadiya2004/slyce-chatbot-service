@@ -1,0 +1,276 @@
+{
+  "Vegetables": {
+    "examples": [
+      "Potato",
+      "Onion",
+      "Tomato",
+      "Dudhi - Bottle Gourd (300g - 500g)",
+      "Bhindi - Okra - Lady Finger",
+      "Lemon",
+      "Cabbage (600g - 800g)",
+      "Cauliflower (500g - 700g)"
+    ],
+    "count": 107
+  },
+  "Kitchen Products": {
+    "examples": [
+      "Cucumber - Kitchen",
+      "Kaccha Papaya",
+      "Kacchi Keri - Kitchen",
+      "Ching's Secret Dark Soy Sauce 750g - Kitchen",
+      "Ching's Secret Green Chilly Sauce 680g - Kitchen",
+      "Ching's Secret Red Chilli Sauce, 680g - Kitchen",
+      "Wagh Bakri Leaf Tea, 1Kg - Kitchen",
+      "American Garden Black Olives Sliced 450g - Kitchen"
+    ],
+    "count": 134
+  },
+  "Exotic Fruits": {
+    "examples": [
+      "Apple Royal Gala from Turkey",
+      "Packham Pear from Argentina",
+      "Gooseberry - Husk Cherry",
+      "ORANGE",
+      "Fresh Cherry from Australia",
+      "Grapefruit from South Africa (200-230g)",
+      "Fresh Blackberry Imported 125g",
+      "Fresh Blueberry 125g"
+    ],
+    "count": 258
+  },
+  "Exotic Cheeses": {
+    "examples": [
+      "BRIE-SPOTTED COW 220G",
+      "TRUFFLE BRIE-SPOTTED COW 220G",
+      "CAMEMBERT-SPOTTED COW 220G",
+      "SPOTTED COW MOZZARELLA DI BUFALA 240G",
+      "SPOTTED COW BURRATA DI BUFALA 130G",
+      "BEGUM VICTORIA FONTINA 200G",
+      "BEGUM VICTORIA MANCHEGO 200G",
+      "BEGUM VICTORIA HAVARTI 200G"
+    ],
+    "count": 141
+  },
+  "Exotic Vegetables": {
+    "examples": [
+      "Bell Pepper Red",
+      "Bell Pepper Yellow",
+      "Baby Corn",
+      "Italian Basil",
+      "Curled Parsley",
+      "Broccoli (200g-300g)",
+      "Celery",
+      "Iceberg Lettuce (300g-400g)"
+    ],
+    "count": 154
+  },
+  "Gourmet & World Food": {
+    "examples": [
+      "Happy Jars - Dark Chocolate Almond Butter 265g",
+      "Happy Jars - Unsweetened Almond Butter 265g",
+      "Happy Jars - Dark Chocolate Peanut Butter 290g",
+      "Happy Jars - Unsweetened Creamy Peanut Butter 290g",
+      "HAPPY JARS-UNSWEETENED CRUNCHY PEANUT BUTTER 290G",
+      "Happy Jars - Jaggery Creamy Peanut Butter 290g",
+      "Happy Jars – Jaggery Crunchy Peanut Butter 290g",
+      "HAPPY JARS-CHILLI CHUTNEY PEANUT BUTTER 290G"
+    ],
+    "count": 695
+  },
+  "Undhiyu Meal Kit": {
+    "examples": [
+      "SPICY PEANUT NOODLES-MEAL KIT",
+      "THAI RED CURRY-MEAL KIT",
+      "THAI GREEN CURRY-MEAL KIT",
+      "CREAMY TACO SOUP-MEAL KIT",
+      "STIR FRY VEGETABLES-MEAL KIT",
+      "TOM YUM SOUP WITH THAI GINGER SALAD-MEAL KIT",
+      "CREAMY SPICY VEGGIES WITH SPINACH RICE-MEAL KIT",
+      "PANEER JALFREZI"
+    ],
+    "count": 21
+  },
+  "Vegan": {
+    "examples": [
+      "TOFU - EXTRA FIRM",
+      "TOFU - FIRM",
+      "TOFU - SILKEN",
+      "Soft Spot - Smoked Cheese 200g",
+      "Soft Spot - Cheddar Cheese 200g",
+      "Soft Spot - Mozzarella Cheese 200g",
+      "Soft Spot - Parmezan Cheese 200g",
+      "Soft Spot - Soft Mozzarella Cheese 200g"
+    ],
+    "count": 26
+  },
+  "GROCERY": {
+    "examples": [
+      "LOBIA/CHOLA WHITE",
+      "CHANA DAL",
+      "CHANA DESI",
+      "KABULI CHANA",
+      "MASOOR DAL SPLIT",
+      "MASOOR DAL WHOLE",
+      "MOONG DAL",
+      "MOONG MOGAR DAL"
+    ],
+    "count": 76
+  },
+  "Dairy Products": {
+    "examples": [
+      "EPIGAMIA GREEK YOGURT SMOOTHIE - ALPHONSO MANGO 200ML",
+      "Epigamia Artisanal Curd 400g",
+      "EPIGAMIA BLUEBERRY GREEK YOGURT 90G",
+      "Epigamia Greek Yogurt Smoothie - Blueberry, 180 ml",
+      "EPIGAMIA PLANT-BASED COCONUT BLEND - ALPHONSO MANGO 90G",
+      "EPIGAMIA PLANT BASED COCONUT BLEND - UNSWEETENED 90G",
+      "EPIGAMIA PLANT BASED COCONUT BLEND WITH COCONUT JAGGERY 90G",
+      "EPIGAMIA FRUIT YOGURT ALPHONSO MANGO 75G"
+    ],
+    "count": 53
+  },
+  "Super Food": {
+    "examples": [
+      "Kelloggs - Corn Flakes Original 475g",
+      "Kelloggs - Crunchy Granola - Almonds & Cranberries - Breakfast Cereals Multigrain Flakes 460g",
+      "Kelloggs - Crunchy Granola - Chocolate & Almonds - Breakfast Cereals Multigrain Flakes 460g",
+      "Kelloggs - Oats - Low in Sodium, Soluble Fibre, Reduce Cholesterol 400g",
+      "Jewel Farmer - American Dried Cranberries 200g - Ready To Eat | Gluten Free",
+      "Jewel Farmer - Dried Fruits & Berries Mix 200g - Ready To Eat",
+      "Jewel Farmer - Nuts & Berries Mix 200g - Ready To Eat",
+      "Jewel Farmer - Seeds & Berries Mix 250g - Ready To Eat"
+    ],
+    "count": 37
+  },
+  "Breakfast Essentials": {
+    "examples": [
+      "Kelloggs - Special K Original Low Fat Breakfast Cereals 455g",
+      "Kelloggs - Corn Flakes Original Super Saver Pack 1.08Kg",
+      "Kelloggs - Muesli 0% Added Sugar Breakfast Cereal 500g",
+      "Kelloggs - Muesli with 21% Fruit, Nut & Seeds 500g",
+      "Kelloggs - Muesli with 22% Fruit Magic - Papaya, Raisins, Apple & Peach 500g",
+      "Kelloggs - Muesli Nuts Delight - Almonds & Raisins 500g",
+      "Kelloggs - Crunchy Granola - Honey, Almonds, Strawberry & Pumpkin Seeds 460g",
+      "MAGGI 2-MINUTE INSTANT NOODLES COMBO - 8 PACKS - MASALA 560G"
+    ],
+    "count": 12
+  },
+  "Salad Bowls": {
+    "examples": [
+      "Thai Mango Salad",
+      "Italian Panzanella Salad",
+      "Asian Edamame Salad",
+      "Tex-Mex Salad",
+      "Chickpea Mediterranean Salad",
+      "Burrata Pesto Salad",
+      "Guacamole 200g",
+      "Thai Crunch Salad"
+    ],
+    "count": 37
+  },
+  "Smoothie Bowls": {
+    "examples": [
+      "Choco Choco Smoothie Bowl, 300g",
+      "Very Berry Smoothie Bowl, 300g",
+      "BRAVOCADO SMOOTHIE BOWL",
+      "Mango Tango Smoothie Bowl, 300g",
+      "Apple & Beetroot Juice",
+      "Extra Granola for Smoothie",
+      "Malta Juice",
+      "Sunshine Smoothie Bowl"
+    ],
+    "count": 8
+  },
+  "Warm Bowls": {
+    "examples": [
+      "Asian Stir Fried Veggies Bowl",
+      "Mexican Burrito Bowl",
+      "Laksa Noodles Soup",
+      "Pasta Alfredo",
+      "Creamy Asparagus Soup",
+      "Spicy Miso Ramen",
+      "Tantanmen Ramen",
+      "Ravioli in Arrabbiatta Sauce"
+    ],
+    "count": 15
+  },
+  "Dry Fruits, Nuts & Seeds": {
+    "examples": [
+      "Natural Medjoul Premium Dates from UAE - Jumbo Size 500g",
+      "Exotic Pine Nuts (Chilgoza) from Afghanistan",
+      "Exotic Macadamia Nuts from USA - Grade A - Premium Quality",
+      "Exotic Hazelnut Kernels from USA",
+      "Exotic Brazil Nuts from USA - Grade A - Premium Quality",
+      "Premium Munakka Raisins from Afghanistan",
+      "Iran Original Almonds Raw - Grade A",
+      "Medjoul Super Premium Dates Jumbo Size from Jordan 500g - Juicy & Sweet"
+    ],
+    "count": 26
+  },
+  "Mexican Food Fiesta": {
+    "examples": [
+      "Nachos - House Special",
+      "Taco Twist Soup",
+      "Tostadas - 3 Pieces",
+      "Mango Salsa Tostadas - 3 Pieces",
+      "Quesadilla Spicy Chili Cheese",
+      "Soft Shell Tacos Classic - 2 Pieces",
+      "Soft Shell Tacos with Hot Honey & Mango Salsa - 2 Pieces"
+    ],
+    "count": 7
+  },
+  "Maa Ke Haath Ka Khana": {
+    "examples": [
+      "Taco Salad",
+      "Beans and Corn Cheese Quesadilla",
+      "Paneer Butter Masala & Rice Combo",
+      "Hakka Noodles & Manchurian With Spicy Cucumber Curls",
+      "Burnt Garlic Rice & Exotic Veggies in Hot Garlic Sauce with Asian Slaw in Peanut Dressing",
+      "Penne Arrabiatta Pasta with Stracciatella Cheese & Herbed Garlic Bread",
+      "Rigatoni Allarosa Pasta with Herbed Garlic Bread",
+      "Thai Red Curry with Jasmine Rice"
+    ],
+    "count": 45
+  },
+  "Salad Dressings & Dips": {
+    "examples": [
+      "Basil Infused Caesar Salad Dressing",
+      "Lebanese Herbed Salad Dressing",
+      "Thai Crunch Salad Dressing",
+      "Crunchy Noodles Salad Dressing",
+      "Asian Edamame Salad Dressing",
+      "Italian Panzanella Salad Dressing",
+      "Greek Salad Dressing"
+    ],
+    "count": 7
+  },
+  "Gift Promotion": {
+    "examples": [
+      "Food Container - Set of 3"
+    ],
+    "count": 1
+  },
+  "Soup Bowls": {
+    "examples": [
+      "Chunky Chipotle Paneer Soup",
+      "Five Spice Soup",
+      "Broccoli Cheddar Soup",
+      "Thai Tom Kha Soup",
+      "Garlicky Mushrooms Soup"
+    ],
+    "count": 5
+  },
+  "JAIN Salad": {
+    "examples": [
+      "Asian Edamame Salad - JAIN",
+      "Lebanese Fattoush Salad - JAIN",
+      "Classic Caesar Salad - JAIN",
+      "Thai Som Tam Salad - JAIN",
+      "Mediterranean Hummus Salad - JAIN",
+      "Italian Panzanella Salad - JAIN",
+      "Greek Salad - JAIN",
+      "Crispy Noodles Salad - JAIN"
+    ],
+    "count": 9
+  }
+}
